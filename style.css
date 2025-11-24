@@ -1,0 +1,103 @@
+/* ====== GLOBAL STYLES ====== */
+body {
+    margin: 0;
+    padding: 0;
+    background: #000000;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+}
+
+/* ====== HEADER ====== */
+.header {
+    background: #007BFF; /* Blue */
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    color: #FFD700; /* Gold */
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+/* ====== NAVIGATION ====== */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #FFD700; /* Gold */
+    color: #000000;
+}
+
+/* ====== MAIN CONTENT BOX ====== */
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: #111111;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #007BFF; /* Blue outline */
+    box-shadow: 0 0 15px #007BFF;
+}
+
+.container h2 {
+    color: #FFD700; /* Gold */
+}
+
+/* ====== BUTTON STYLE ====== */
+.btn {
+    background: #28A745; /* Green */
+    color: white;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #FFD700;
+    color: #000;
+}
+
+/* ====== MEDIA BOXES ====== */
+.media-box {
+    background: #1c1c1c;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #28A745;
+}
+
+.media-box h3 {
+    color: #FFD700;
+}
+
+audio, video {
+    width: 100%;
+    outline: none;
+    border-radius: 8px;
+}
+
+/* ====== FOOTER ====== */
+.footer {
+    background: #28A745; /* Green */
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #ffffff;
+    font-weight: bold;
+}
